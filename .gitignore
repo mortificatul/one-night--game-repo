@@ -1,0 +1,16 @@
+# Godot 4+ specific ignores
+.godot/
+
+# C# / .NET build artifacts
+.mono/
+bin/
+obj/
+*.csproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+Thumbs.db
